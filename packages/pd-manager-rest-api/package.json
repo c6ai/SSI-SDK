@@ -43,7 +43,7 @@
     "@types/passport": "^1.0.12",
     "@types/passport-azure-ad": "^4.3.1",
     "@types/uuid": "^9.0.1",
-    "@veramo/data-store": "4.2.0",
+    "@veramo/data-store": "6.0.2",
     "@veramo/did-manager": "4.2.0",
     "@veramo/did-provider-ion": "4.2.0",
     "@veramo/key-manager": "4.2.0",
