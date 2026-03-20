@@ -47,7 +47,7 @@
     "@types/passport": "^1.0.12",
     "@types/uuid": "^9.0.3",
     "@veramo/credential-w3c": "4.2.0",
-    "@veramo/data-store": "4.2.0",
+    "@veramo/data-store": "6.0.2",
     "@veramo/did-manager": "4.2.0",
     "@veramo/did-provider-key": "4.2.0",
     "@veramo/did-provider-web": "4.2.0",
